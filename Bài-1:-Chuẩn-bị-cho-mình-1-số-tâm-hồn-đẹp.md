@@ -53,6 +53,32 @@ Các bạn tự tìm hiểu nhé:
 
 Còn nếu không làm được thì thuê, tìm trên Google cũng kha khá bên nhận cài (dĩ nhiên là có phí rồi).
 
+## 3. Phần mềm là phải xịn!
+
+Để có phát triển ứng dụng iOS/ MacOS/ WatchOS (hệ sinh thái Apple nói chung), bạn cần cài đặt 1 phần mềm có tên là **Xcode**.
+
+Icon nó như thế này này:
+
+![](https://i.redd.it/xbf206upai651.png)
+
+Muốn cài đặt thì cứ vào Apple Store trên Mac rồi search _Xcode_ là ra thôi (cái này dễ quá rồi).
+
+Xcode là IDE (Integrated development environment) chính thức của Apple: nơi bạn sẽ gõ các dòng code, xây dựng các giao diện, chạy thử, phân phối ứng dụng, ...
+Xcode bao gồm:
+* SDK (Software development kit): làm thế nào để IDE - hay nói cụ thể ra là trình dịch (Compiler) - có thể hiểu được khi bạn gõ 1 dòng code, 1 cái gì đó tương ứng sẽ được thực hiện trên ứng dụng của bạn. Đó chính là nhiệm vụ của SDK.
+* Các thứ khác không cần quan tâm (để dành tâm hồn học những thứ khác cần thiết hơn nhé).
+
+### Dông dài thêm chút về SDK
+Bạn phát triển Java, sẽ cần cậy đến JDK.
+
+Android -> Android SDK.
+
+iOS -> iOS SDK.
+
+Trách nhiệm phát triển SDK thuộc về phía cung cấp sản phẩm (Apple, Google, Oracle, ...). Anh muốn nhiều nhà phát triển tham gia làm giàu hệ sinh thái của mình, anh cần phải cung cấp cho họ 1 bộ SDK đủ tốt.
+
+Trách nhiệm của các nhà phát triển là gì? Họ phải liên tục học hỏi, cập nhật khi nhà phát hành cung cấp phiên bản mới của SDK. Mục tiêu cuối cùng luôn là sự thoả mãn và trải nghiệm của người dùng cuối.
+
 ___
 Cơ bản là cũng xong bước chuẩn bị rồi. Một số thứ tôi coi như mặc định các bạn đã có nhé:
 * Có mạng Internet 📡 (Tôi nói thật: Bill Gates cũng không thành công nếu như không có mạng).
